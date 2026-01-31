@@ -1,0 +1,101 @@
+OrderID,Date,Customer,Email,Total,Items,Status
+ORD1001,2024-05-18,David Brown,david.brown1@mail.com,2000,4,Preparing
+ORD1002,2024-06-25,Chris Wilson,chris.wilson2@mail.com,2250,3,Delivered
+ORD1003,2024-02-18,Michael Davis,michael.davis3@example.com,750,1,Delivered
+ORD1004,2024-08-20,Jane Doe,jane.doe4@mail.com,3000,4,Out for Delivery
+ORD1005,2024-02-27,Sarah Wilson,sarah.wilson5@email.com,4000,4,Preparing
+ORD1006,2024-08-14,Michael Williams,michael.williams6@mail.com,3750,5,Pending
+ORD1007,2024-11-20,Jane Williams,jane.williams7@example.com,4000,5,Preparing
+ORD1008,2024-10-18,David Wilson,david.wilson8@inbox.com,1500,2,Delivered
+ORD1009,2024-11-06,David Miller,david.miller9@email.com,500,1,Pending
+ORD1010,2024-02-05,Michael Wilson,michael.wilson10@mail.com,1500,2,Canceled
+ORD1011,2024-07-28,Mary Moore,mary.moore11@example.com,1000,2,Out for Delivery
+ORD1012,2024-11-04,Mary Davis,mary.davis12@inbox.com,2250,3,Delivered
+ORD1013,2024-09-17,Jane Parker,jane.parker13@inbox.com,1000,1,Pending
+ORD1014,2024-06-18,Chris Miller,chris.miller14@mail.com,1250,1,Pending
+ORD1015,2024-08-01,Emily Doe,emily.doe15@email.com,750,1,Preparing
+ORD1016,2024-03-24,David Wilson,david.wilson16@mail.com,1750,5,Out for Delivery
+ORD1017,2024-03-12,David Doe,david.doe17@mail.com,500,1,Delivered
+ORD1018,2024-02-13,David Miller,david.miller18@inbox.com,2000,4,Preparing
+ORD1019,2024-12-25,Michael Jane,michael.jane19@inbox.com,1500,2,Pending
+ORD1020,2024-01-26,Chris Miller,chris.miller20@example.com,2000,4,Delivered
+ORD1021,2024-04-03,Mary Parker,mary.parker21@mail.com,2500,5,Delivered
+ORD1022,2024-05-18,Chris Parker,chris.parker22@mail.com,750,1,Delivered
+ORD1023,2024-09-24,Michael Moore,michael.moore23@mail.com,1500,2,Delivered
+ORD1024,2024-05-11,Jane Parker,jane.parker24@example.com,1500,2,Pending
+ORD1025,2024-07-20,Jessica Wilson,jessica.wilson25@inbox.com,1000,2,Delivered
+ORD1026,2024-03-08,Mary Jane,mary.jane26@email.com,500,1,Preparing
+ORD1027,2024-02-23,Michael Wilson,michael.wilson27@example.com,1500,2,Delivered
+ORD1028,2024-05-02,David Miller,david.miller28@email.com,2000,4,Preparing
+ORD1029,2024-10-21,Michael Jane,michael.jane29@example.com,4000,5,Pending
+ORD1030,2024-02-09,Mary Davis,mary.davis30@mail.com,750,1,Out for Delivery
+ORD1031,2024-02-22,Jessica Doe,jessica.doe31@example.com,750,1,Preparing
+ORD1032,2024-03-24,Jane Miller,jane.miller32@example.com,1250,1,Pending
+ORD1033,2024-11-20,Chris Parker,chris.parker33@mail.com,1000,1,Delivered
+ORD1034,2024-02-20,John Miller,john.miller34@inbox.com,2000,2,Preparing
+ORD1035,2024-04-07,Mary Doe,mary.doe35@example.com,1500,2,Pending
+ORD1036,2024-06-25,Mary Parker,mary.parker36@example.com,1250,1,Pending
+ORD1037,2024-09-02,Jessica Parker,jessica.parker37@email.com,2000,4,Delivered
+ORD1038,2024-02-15,Sarah Davis,sarah.davis38@example.com,2000,4,Preparing
+ORD1039,2024-01-09,Chris Smith,chris.smith39@inbox.com,1250,1,Pending
+ORD1040,2024-06-03,Michael Smith,michael.smith40@inbox.com,1750,5,Pending
+ORD1041,2024-08-01,Emily Brown,emily.brown41@example.com,1250,1,Canceled
+ORD1042,2024-01-08,John Davis,john.davis42@mail.com,1500,2,Preparing
+ORD1043,2024-11-28,Mary Doe,mary.doe43@example.com,2000,2,Pending
+ORD1044,2024-05-18,Emily Doe,emily.doe44@inbox.com,1500,2,Delivered
+ORD1045,2024-12-07,Chris Jane,chris.jane45@example.com,2500,5,Canceled
+ORD1046,2024-09-08,David Parker,david.parker46@mail.com,1500,2,Pending
+ORD1047,2024-08-09,David Jane,david.jane47@inbox.com,1000,1,Delivered
+ORD1048,2024-01-14,Sarah Doe,sarah.doe48@inbox.com,2000,2,Preparing
+ORD1049,2024-07-28,Michael Davis,michael.davis49@example.com,1250,1,Delivered
+ORD1050,2024-05-15,Jane Doe,jane.doe50@example.com,2000,2,Pending
+ORD1051,2024-04-18,Sarah Jane,sarah.jane51@example.com,500,1,Canceled
+ORD1052,2024-01-03,Emily Doe,emily.doe52@email.com,500,1,Out for Delivery
+ORD1053,2024-06-25,Peter Williams,peter.williams53@email.com,2000,2,Pending
+ORD1054,2024-04-09,Jane Moore,jane.moore54@mail.com,1250,1,Canceled
+ORD1055,2024-01-20,Jane Parker,jane.parker55@mail.com,1500,3,Out for Delivery
+ORD1056,2024-03-24,John Miller,john.miller56@mail.com,2000,4,Pending
+ORD1057,2024-09-24,David Brown,david.brown57@example.com,1250,1,Delivered
+ORD1058,2024-02-18,Sarah Moore,sarah.moore58@email.com,1000,1,Preparing
+ORD1059,2024-06-11,Jane Parker,jane.parker59@mail.com,250,1,Out for Delivery
+ORD1060,2024-11-26,Emily Davis,emily.davis60@inbox.com,2250,3,Delivered
+ORD1061,2024-04-02,Emily Williams,emily.williams61@mail.com,1750,5,Canceled
+ORD1062,2024-01-27,Chris Davis,chris.davis62@inbox.com,1500,3,Preparing
+ORD1063,2024-05-09,John Miller,john.miller63@example.com,2500,5,Canceled
+ORD1064,2024-05-24,Chris Jane,chris.jane64@mail.com,1000,1,Out for Delivery
+ORD1065,2024-07-28,Mary Miller,mary.miller65@example.com,1000,1,Pending
+ORD1066,2024-09-02,David Miller,david.miller66@inbox.com,1000,2,Pending
+ORD1067,2024-07-27,Peter Doe,peter.doe67@inbox.com,1000,1,Out for Delivery
+ORD1068,2024-03-08,Jane Williams,jane.williams68@inbox.com,1000,1,Pending
+ORD1069,2024-10-21,Emily Wilson,emily.wilson69@inbox.com,250,1,Out for Delivery
+ORD1070,2024-05-04,Jane Parker,jane.parker70@mail.com,2500,5,Out for Delivery
+ORD1071,2024-03-24,John Doe,john.doe71@email.com,750,1,Canceled
+ORD1072,2024-12-09,Jane Williams,jane.williams72@mail.com,2250,3,Delivered
+ORD1073,2024-01-09,Michael Jane,michael.jane73@inbox.com,1000,2,Delivered
+ORD1074,2024-01-21,Michael Jane,michael.jane74@email.com,1500,3,Canceled
+ORD1075,2024-12-03,John Davis,john.davis75@example.com,1500,3,Out for Delivery
+ORD1076,2024-07-27,Chris Miller,chris.miller76@inbox.com,2250,3,Canceled
+ORD1077,2024-07-20,Jessica Smith,jessica.smith77@mail.com,2000,4,Preparing
+ORD1078,2024-08-13,Sarah Parker,sarah.parker78@mail.com,1500,2,Canceled
+ORD1079,2024-08-16,John Brown,john.brown79@example.com,750,1,Canceled
+ORD1080,2024-02-12,David Wilson,david.wilson80@mail.com,1000,1,Preparing
+ORD1081,2024-09-08,Emily Doe,emily.doe81@example.com,2000,2,Out for Delivery
+ORD1082,2024-05-23,Jane Parker,jane.parker82@mail.com,1500,2,Preparing
+ORD1083,2024-03-27,Peter Jane,peter.jane83@mail.com,1000,2,Delivered
+ORD1084,2024-06-25,Sarah Doe,sarah.doe84@inbox.com,1500,3,Canceled
+ORD1085,2024-03-20,Mary Jane,mary.jane85@email.com,1750,5,Canceled
+ORD1086,2024-12-25,Chris Wilson,chris.wilson86@example.com,1000,2,Preparing
+ORD1087,2024-06-23,Michael Wilson,michael.wilson87@mail.com,1250,1,Preparing
+ORD1088,2024-02-05,David Parker,david.parker88@email.com,1000,1,Preparing
+ORD1089,2024-05-21,Michael Jane,michael.jane89@inbox.com,250,1,Preparing
+ORD1090,2024-02-07,Mary Moore,mary.moore90@example.com,750,1,Canceled
+ORD1091,2024-07-16,Emily Williams,emily.williams91@email.com,1250,1,Preparing
+ORD1092,2024-03-27,John Doe,john.doe92@mail.com,2500,5,Out for Delivery
+ORD1093,2024-01-20,Jessica Smith,jessica.smith93@inbox.com,2250,3,Delivered
+ORD1094,2024-07-17,Jane Parker,jane.parker94@example.com,2250,3,Delivered
+ORD1095,2024-05-18,Sarah Jane,sarah.jane95@example.com,1250,1,Preparing
+ORD1096,2024-11-20,Jane Wilson,jane.wilson96@mail.com,750,1,Out for Delivery
+ORD1097,2024-01-19,Jessica Williams,jessica.williams97@mail.com,1500,2,Canceled
+ORD1098,2024-01-18,Sarah Parker,sarah.parker98@email.com,1000,1,Delivered
+ORD1099,2024-06-28,Mary Parker,mary.parker99@inbox.com,250,1,Preparing
+ORD1100,2024-09-02,David Williams,david.williams100@inbox.com,2500,5,Delivered

@@ -1,0 +1,118 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant spread of various Thai dishes on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0aGFpJTIwZm9vZHxlbnwwfHx8fDE3Njk2ODM1Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thai food"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Avatar for a user account.",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk3NDY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "restaurant-1",
+      "description": "Exterior of Baan Thai restaurant.",
+      "imageUrl": "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0aGFpJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3Njk3MDY5MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thai restaurant"
+    },
+    {
+      "id": "restaurant-2",
+      "description": "Cozy interior of Siam Spice restaurant.",
+      "imageUrl": "https://images.unsplash.com/photo-1560130934-590b85fc08e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY5NzUyNzc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "restaurant-3",
+      "description": "Modern look of Urban Wok restaurant.",
+      "imageUrl": "https://images.unsplash.com/photo-1719204089341-11dec48eae19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjByZXN0YXVyYW50fGVufDB8fHx8MTc2OTc3ODQ1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern restaurant"
+    },
+    {
+      "id": "restaurant-4",
+      "description": "Green Curry House restaurant front.",
+      "imageUrl": "https://images.unsplash.com/photo-1672224215465-7d23500c67b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWZlJTIwZnJvbnR8ZW58MHx8fHwxNzY5Nzc4NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe front"
+    },
+    {
+      "id": "restaurant-5",
+      "description": "Pasta Paradise storefront",
+      "imageUrl": "https://images.unsplash.com/photo-1579027989536-b7b1f875659b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpdGFsaWFuJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3Njk3NDQwODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italian restaurant"
+    },
+    {
+      "id": "restaurant-6",
+      "description": "Sushi Central storefront",
+      "imageUrl": "https://images.unsplash.com/photo-1696449241254-11cf7f18ce32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXNoaSUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzY5NzIwMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi restaurant"
+    },
+    {
+      "id": "menu-pad-thai",
+      "description": "A plate of delicious Pad Thai.",
+      "imageUrl": "https://images.unsplash.com/photo-1655091273851-7bdc2e578a88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2OTcwNjkwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pad thai"
+    },
+    {
+      "id": "menu-green-curry",
+      "description": "A bowl of spicy green curry.",
+      "imageUrl": "https://images.unsplash.com/photo-1637341207266-996c20e3ae93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmVlbiUyMGN1cnJ5fGVufDB8fHx8MTc2OTY4OTc1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green curry"
+    },
+    {
+      "id": "menu-tom-yum",
+      "description": "A steaming bowl of Tom Yum soup.",
+      "imageUrl": "https://images.unsplash.com/photo-1623588724180-0c9daa8e53d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0b20lMjB5dW18ZW58MHx8fHwxNzY5NzA2OTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tom yum"
+    },
+    {
+      "id": "menu-mango-sticky-rice",
+      "description": "Classic Thai dessert, mango sticky rice.",
+      "imageUrl": "https://images.unsplash.com/photo-1711161988375-da7eff032e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW5nbyUyMHN0aWNreSUyMHJpY2V8ZW58MHx8fHwxNzY5Nzc4NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mango sticky rice"
+    },
+    {
+      "id": "menu-spring-rolls",
+      "description": "Crispy fried spring rolls.",
+      "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcHJpbmclMjByb2xsc3xlbnwwfHx8fDE3Njk3MDE0MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spring rolls"
+    },
+    {
+      "id": "menu-massaman-curry",
+      "description": "Rich and mild Massaman curry with beef.",
+      "imageUrl": "https://images.unsplash.com/photo-1672933036331-e27ffae157bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNzYW1hbiUyMGN1cnJ5fGVufDB8fHx8MTc2OTcwNjkwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "massaman curry"
+    },
+    {
+      "id": "menu-spaghetti-carbonara",
+      "description": "Creamy spaghetti carbonara.",
+      "imageUrl": "https://images.unsplash.com/photo-1546549032-9571cd6b27df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcGFnaGV0dGklMjBjYXJib25hcmF8ZW58MHx8fHwxNzY5NzUyNTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti carbonara"
+    },
+    {
+      "id": "menu-margherita-pizza",
+      "description": "Classic Margherita pizza.",
+      "imageUrl": "https://images.unsplash.com/photo-1564936281291-294551497d81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzY5Njk1NzgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "menu-sushi-platter",
+      "description": "Assortment of fresh sushi.",
+      "imageUrl": "https://images.unsplash.com/photo-1765100023015-941b763b78c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VzaGklMjBwbGF0dGVyfGVufDB8fHx8MTc2OTc2NzM2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "menu-ramen",
+      "description": "A bowl of tonkotsu ramen.",
+      "imageUrl": "https://images.unsplash.com/photo-1766871139455-e71da53674fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmFtZW4lMjBub29kbGVzfGVufDB8fHx8MTc2OTc3ODQ1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ramen noodles"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A stylized map showing a delivery route.",
+      "imageUrl": "https://images.unsplash.com/photo-1717343823307-973d0903d222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMG1hcHxlbnwwfHx8fDE3Njk3NTgzNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
+}
